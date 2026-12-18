@@ -1,5 +1,11 @@
 # Emberfall Duel
 
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/Alemia226/emberfall-duel/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/Alemia226/emberfall-duel/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+
+Entered in the [make.fun best card game bounty](https://make.fun/bounty/best-card-game-20261218-0000).
+
 An original, fully offline card battler for the desktop browser. You are the
 Embercaller; across the table sits the Ashen Warden, an AI opponent. Summon
 ember spirits, trade blows across two courts, and reduce his 30 health to
